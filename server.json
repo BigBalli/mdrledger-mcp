@@ -1,0 +1,11 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.mdrledger/mcp",
+  "title": "MDR Ledger",
+  "description": "FDA MAUDE device reports by product code and period: counts, problem codes, records with FDA links.",
+  "version": "1.0.0",
+  "websiteUrl": "https://mdrledger.com/connect",
+  "repository": {"url": "https://github.com/BigBalli/mdrledger-mcp", "source": "github"},
+  "icons": [{"src": "https://mdrledger.com/assets/icon-512.png", "mimeType": "image/png", "sizes": ["512x512"]}],
+  "remotes": [{"type": "streamable-http", "url": "https://mdrledger.com/mcp"}]
+}

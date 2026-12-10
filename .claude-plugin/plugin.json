@@ -1,0 +1,20 @@
+{
+  "name": "mdrledger",
+  "displayName": "MDR Ledger",
+  "icon": "./assets/icon-512.png",
+  "version": "1.0.0",
+  "description": "FDA MAUDE medical device adverse event reports in Claude: report counts and summary-weighted events by product code, problem code and period, and records with links to FDA, through the MDR Ledger MCP server, plus a skill that knows how to read the numbers.",
+  "author": {
+    "name": "BigBalli",
+    "email": "hello@mdrledger.com",
+    "url": "https://bigballi.com"
+  },
+  "homepage": "https://mdrledger.com/connect",
+  "repository": "https://github.com/BigBalli/mdrledger-mcp",
+  "privacyPolicyUrl": "https://mdrledger.com/privacy",
+  "termsOfServiceUrl": "https://mdrledger.com/terms",
+  "documentationUrl": "https://mdrledger.com/connect",
+  "supportUrl": "https://mdrledger.com/connect",
+  "license": "MIT",
+  "keywords": ["fda", "maude", "medical-devices", "adverse-events", "mdr", "postmarket-surveillance", "regulatory-affairs", "product-codes"]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "mdrledger": {
+      "type": "http",
+      "url": "https://mdrledger.com/mcp"
+    }
+  }
+}

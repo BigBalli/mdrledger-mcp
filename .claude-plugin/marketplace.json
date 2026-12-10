@@ -1,0 +1,12 @@
+{
+  "name": "mdrledger",
+  "description": "The MDR Ledger plugin: FDA MAUDE medical device report data in Claude.",
+  "owner": {"name": "BigBalli", "email": "hello@mdrledger.com"},
+  "plugins": [
+    {
+      "name": "mdrledger",
+      "source": "./",
+      "description": "Count FDA MAUDE device reports by product code, problem code and period, and list records with links to FDA, through the MDR Ledger MCP server."
+    }
+  ]
+}
